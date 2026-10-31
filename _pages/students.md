@@ -12,6 +12,7 @@ This page lists the doctoral candidates and students I supervise personally.
 
 Current PhD Candidates
 ---------------------    
+- [Thomas Sepanosian](https://www.sepanosian.com/), PhD Thesis, Wearable Computing for Health, Co-advised with Duc Le Viet (expected graduation 2030)
 - [Minh Thanh Nguyen](https://people.utwente.nl/m.t.nguyen), PhD Thesis, Efficient Uncertainty Quantification (UQ) for Video-based Invisible Motion Tracking, Co-advised with Duc Le Viet (expected graduation 2029)
 - [Hai Long Nguyen](https://people.utwente.nl/hailong.nguyen), PhD Thesis, Neuro-symbolic AI for microfabricated fluidic sensors, Co-advised with Duc Le Viet (expected graduation 2029)
 - [Adarsh Nanjaiya Latha](https://people.utwente.nl/a.nanjaiyalatha), PhD Thesis, Multi-modal Information in Drone Swarms, Co-advised with Alex Chiumento (expected graduation 2029)
@@ -33,9 +34,10 @@ PhD and EngD Graduates
 
 Completed MSc Theses
 --------------------  
+- Cavwin Robert Magesh, StepSight: Hands-Free Command and Control in XR Through Bilateral Foot Gestures and Eye Gaze, Co-advised with Gwen Qin and Berend Jan van der Zwaag, University of Twente (October 2026)
 - Sakshi Chonkar, Silent Speech Recognition using Earables: Technology and User Evaluation, Co-advised with Dennis Reidsma, University of Twente (September 2026)
 - Arda Güney, Multimodal Wearable Sensing of Group Activity: Understanding, Recognizing and Predicting Collaborative Group Activities from Wearable Sensor Data, Co-advised with Gwenn Englebienne, University of Twente (August 2026)
-- Nina Schoppe, Using Gradient-Based Analysis for Sensor-Fault Detection in Federated Learning in the Context of Cyber-Physical Systems, University of Twente (August 2026)
+- Nina Schoppe, Using Gradient-Based Analysis for Sensor-Fault Detection in Federated Learning in the Context of Cyber-Physical Systems, Co-advised with Berend Jan van der Zwaag, University of Twente (August 2026)
 - Damian Gonzalez Gonzalez, MSc thesis: A Lightweight Ensemble Framework for Sensor Fault Detection and Sensor Fusion in Earable Devices, University of Twente (November 2025)
 - Bambang Muharto, MSc thesis: Silent Communication in High Noise Environments Using Earables: A Multi-Modal Sensing Approach University of Twente (August 2025)
 - Sidhharth Balakrishnan, MSc thesis: [Earable-Based Visual Distraction Monitoring in Cyclists](https://purl.utwente.nl/essays/106412), University of Twente (June 2025)
