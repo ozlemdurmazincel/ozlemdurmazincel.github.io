@@ -11,6 +11,7 @@ author_profile: true
 
 2026
 ----
+- <span class="news-date">October 2026</span> Cavwin Robert Magesh presented his MSc Thesis, "StepSight: Hands-Free XR Command and Control Using Bilateral Foot Gestures and Eye Gaze, co-advised with Gwen Qin and Berend Jan van der Zwaag. 
 -  <span class="news-date">Sep 2026</span> I will give a keynote talk at [Alice & Eve Workshop](https://alice-and-eve.github.io/2026/) (Utrecht, October 2026).
 -  <span class="news-date">Sep 2026</span> Sakshi Chonkar presented her MSc Thesis, "Silent Speech Recognition using Earables: Technology and User Evaluation", Co-advised with Dennis Reidsma
 - <span class="news-date">Sep 2026</span> Doctoral committee member for Jeanne Parmentier, Utrecht University and University of Twente, “EQUAINE – Asking machines to understand equine data and keep learning from it.”
