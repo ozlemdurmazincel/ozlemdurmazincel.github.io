@@ -25,7 +25,7 @@ Advisory/Scientific Boards and Evaluation Panels
 
 Conference and Workshop Organization
 =========================   
-- ISWC 2027, International Symposium on Wearable Computers, Seoul (TPC Co-Chair)
+- [ISWC 2027](https://www.ubicomp.org/ubicomp-iswc-2027/), International Symposium on Wearable Computers, Seoul (TPC Co-Chair)
 - IEEE PerCom 2027, the 25th International Conference on Pervasive Computing and Communications (PhD Forum Co-Chair)
 - The 2nd DiversityOne Open Challenge at UbiComp/ISWC 2026 (Co-chair)
 - UbiComp4VRU 2026, 2nd International Workshop on Ubiquitous Computing for Vulnerable Road Users (Co-chair)
@@ -46,7 +46,7 @@ Conference and Workshop Organization
 
 Doctoral Committees
 =========================   
-- University of Kassel, 2026 (reviewer)
+- Johann Götz, University of Kassel, 2026 (reviewer)
 - Jeanne Parmentier, Utrecht/Twente University, 2026
 - Kristina Kirsten, HPI, University of Potsdam, 2026
 - Thomas Hackett, University of Twente, 2026

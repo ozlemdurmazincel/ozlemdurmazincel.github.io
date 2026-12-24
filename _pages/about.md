@@ -28,7 +28,7 @@ Highlights
 ----------
 - **Editorial:** Associate Editor, [ACM IMWUT](https://dl.acm.org/journal/imwut) and [IEEE Internet Computing](https://www.computer.org/csdl/magazine/ic)
 - **Advisory/Scientific Boards:** Member of [Lorentz Center](https://www.lorentzcenter.nl/) Informatics Scientific Advisory Board; UT Advanced Manufacturing Center Scientific Board; EEMCS Data Science & AI Lab, Advisory Board; UT Representative, ARISE (Dutch national research infrastructure for biodiversity monitoring), Steering Board.
-- **Conferences:** TPC Co-Chair, ISWC 2027; PhD Forum Co-Chair, IEEE PerCom 2027; General Chair, iWOAR 2025
+- **Conferences:** TPC Co-Chair, [ISWC 2027](https://www.ubicomp.org/ubicomp-iswc-2027/); PhD Forum Co-Chair, IEEE PerCom 2027; General Chair, iWOAR 2025
 - **Keynotes/Talks:** UbiComp/ISWC 2025 (DiversityOne), iWOAR 2024 ([all talks](/talks/))
 </div>
 
@@ -61,9 +61,9 @@ Recent News
 <div class="news" markdown="1">
 
 - <span class="news-date">Dec 2026</span> **We're hiring:** four open positions in the Pervasive Systems group: an [EngD in simulation for circular construction logistics](https://utwentecareers.nl/en/vacancies/2686/engd-position-in-simulation-for-circular-construction-logistics/), a [PhD on self-healing, energy-aware non-terrestrial networks for 6G](https://utwentecareers.nl/en/vacancies/2708/phd-position-on-self-healing-energy-aware-non-terrestrial-networks-for-6g/), a [PhD in low-power edge AI for wildlife monitoring](https://utwentecareers.nl/en/vacancies/2700/phd-position-in-low-power-edge-ai-for-wildlife-monitoring/) and an [AI & machine learning data scientist](https://utwentecareers.nl/en/vacancies/2685/ai-machine-learning-data-scientist-turning-sensor-data-into-intelligence/) for the SEFAP project.
-- <span class="news-date">Nov 2026</span> I am serving as Technical Program Committee Co-Chair of ISWC 2027, the International Symposium on Wearable Computers (Seoul, 2027).
+- <span class="news-date">Nov 2026</span> I am serving as Technical Program Committee Co-Chair of [ISWC 2027](https://www.ubicomp.org/ubicomp-iswc-2027/), the International Symposium on Wearable Computers, held with UbiComp in Seoul, 3–7 October 2027.
 - <span class="news-date">Nov 2026</span> I was appointed representative of the Embedded Systems portfolio ("Resource-efficient industrial IoT for advanced sensing and communication") in the University of Twente's Manufacturing@UT initiative.
-- <span class="news-date">Nov 2026</span> Reviewer and member of the doctoral committee for a PhD defence at the University of Kassel (ComTec group) on cooperative collision detection for vulnerable road users.
+- <span class="news-date">Nov 2026</span> Reviewer and member of the doctoral committee for Johann Götz, University of Kassel (ComTec group), on cooperative collision detection for vulnerable road users.
 - <span class="news-date">Oct 2026</span> Panelist on agentic AI for sensing at the UbiSense workshop, UbiComp/ISWC 2026.
 - <span class="news-date">Oct 2026</span> Keynote at the [Alice & Eve Workshop](https://alice-and-eve.github.io/2026/), Utrecht.
 - <span class="news-date">Oct 2026</span> We co-organised two workshops at UbiComp/ISWC 2026: [UbiComp4VRU 2026](https://srv4.comtec.eecs.uni-kassel.de/ubicomp4vru-workshop/) and the [2nd DiversityOne Open Challenge](https://datascientiafoundation.github.io/diversityone-2026).
