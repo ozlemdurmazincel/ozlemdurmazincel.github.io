@@ -7,12 +7,16 @@ author_profile: true
 
 <div class="news" markdown="1">
 
-<!-- TODO (Özlem): add the CIIIC proposal, the two PS videos and the four new doctoral committees under 2026, newest first. -->
-
 2026
 ----
-- <span class="news-date">October 2026</span> Cavwin Robert Magesh presented his MSc Thesis, "StepSight: Hands-Free XR Command and Control Using Bilateral Foot Gestures and Eye Gaze, co-advised with Gwen Qin and Berend Jan van der Zwaag. 
--  <span class="news-date">Sep 2026</span> I will give a keynote talk at [Alice & Eve Workshop](https://alice-and-eve.github.io/2026/) (Utrecht, October 2026).
+- <span class="news-date">Dec 2026</span> **We're hiring:** four open positions in the Pervasive Systems group: an [EngD in simulation for circular construction logistics](https://utwentecareers.nl/en/vacancies/2686/engd-position-in-simulation-for-circular-construction-logistics/), a [PhD on self-healing, energy-aware non-terrestrial networks for 6G](https://utwentecareers.nl/en/vacancies/2708/phd-position-on-self-healing-energy-aware-non-terrestrial-networks-for-6g/), a [PhD in low-power edge AI for wildlife monitoring](https://utwentecareers.nl/en/vacancies/2700/phd-position-in-low-power-edge-ai-for-wildlife-monitoring/) and an [AI & machine learning data scientist](https://utwentecareers.nl/en/vacancies/2685/ai-machine-learning-data-scientist-turning-sensor-data-into-intelligence/) for the SEFAP project.
+- <span class="news-date">Nov 2026</span> I am serving as Technical Program Committee Co-Chair of ISWC 2027, the International Symposium on Wearable Computers (Seoul, 2027).
+- <span class="news-date">Nov 2026</span> I was appointed representative of the Embedded Systems portfolio ("Resource-efficient industrial IoT for advanced sensing and communication") in the University of Twente's Manufacturing@UT initiative.
+- <span class="news-date">Nov 2026</span> Reviewer and member of the doctoral committee for a PhD defence at the University of Kassel (ComTec group) on cooperative collision detection for vulnerable road users.
+- <span class="news-date">Oct 2026</span> Panelist on agentic AI for sensing at the UbiSense workshop, UbiComp/ISWC 2026.
+- <span class="news-date">Oct 2026</span> Keynote at the [Alice & Eve Workshop](https://alice-and-eve.github.io/2026/), Utrecht.
+- <span class="news-date">Oct 2026</span> We co-organised two workshops at UbiComp/ISWC 2026: [UbiComp4VRU 2026](https://srv4.comtec.eecs.uni-kassel.de/ubicomp4vru-workshop/) and the [2nd DiversityOne Open Challenge](https://datascientiafoundation.github.io/diversityone-2026).
+- <span class="news-date">Oct 2026</span> Cavwin Robert Magesh presented his MSc thesis, "StepSight: Hands-Free XR Command and Control Using Bilateral Foot Gestures and Eye Gaze", co-advised with Gwen Qin and Berend Jan van der Zwaag. 
 -  <span class="news-date">Sep 2026</span> Sakshi Chonkar presented her MSc Thesis, "Silent Speech Recognition using Earables: Technology and User Evaluation", Co-advised with Dennis Reidsma
 - <span class="news-date">Sep 2026</span> Doctoral committee member for Jeanne Parmentier, Utrecht University and University of Twente, “EQUAINE – Asking machines to understand equine data and keep learning from it.”
 - <span class="news-date">Sep 2026</span> Doctoral committee member for Kristina Kirsten, HPI University of Potsdam, “Personal Ubiquitous Sensing for Clinical Mental Health Monitoring – Digital Phenotyping Exemplified by Observing Characteristics in Obsessive-Compulsive Disorder”
@@ -22,7 +26,6 @@ author_profile: true
 - <span class="news-date">Aug 2026</span> Nina Schoppe defended her MSc thesis: "Using Gradient-Based Analysis for Sensor-Fault Detection in Federated Learning in the Context of Cyber-Physical Systems" (co-advised with Berend Jan van der Zwaag)
 - <span class="news-date">Aug 2026</span> Fatemeh Massah completed her EngD Thesis: "Towards a Digital Twin for Sustainable Construction Site Operations".
 - <span class="news-date">Aug 2026</span> Doctoral committee member for Thomas Hackett, University of Twente, "Microanemometry: Mo(o)re or Less"
-- <span class="news-date">2026</span> We co-organise two workshops at UbiComp/ISWC 2026: [UbiComp4VRU 2026](https://srv4.comtec.eecs.uni-kassel.de/ubicomp4vru-workshop/) and the [2nd DiversityOne Open Challenge](https://datascientiafoundation.github.io/diversityone-2026).
 - <span class="news-date">July 2026</span> Doctoral committee member for Khalil Ben Fredj, University of Twente: "B2X: BLE-Based Bicycle-to-Everything Wireless Communications".
 - <span class="news-date">June 2026</span> our project, "Responsible Immersive Support for Firefighter Retreat under Unreliable Spatial and Communication Information," has been awarded funding by Nationaal Regieorgaan Praktijkgericht Onderzoek SIA (NWO) through the [NGF-CIIIC Start program!](https://www.ciiic.nl/) 
 - <span class="news-date">May 2026</span> Invited talk at the Mobile and Wearable Health Seminar Series, University of Cambridge: [Resource-Efficient Health Sensing from (W)Earables to Ecosystems](https://talks.cam.ac.uk/talk/index/242839/).

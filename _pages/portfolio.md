@@ -10,13 +10,17 @@ The Pervasive Systems group works across the sensing stack: from multimodal data
 
 Current Projects
 ----------------
-- **[TRUMAN](https://truman-horizon.eu/): Trustworthy Human-centric Artificial Intelligence**, Horizon Europe (2025–ongoing). The Pervasive Systems group contributes to Work Package 3 (AI Methods).
-- Responsible Immersive Support for Firefighter Retreat under Unreliable Spatial and Communication Information,  funding by Nationaal Regieorgaan Praktijkgericht Onderzoek SIA (NWO) through the NGF-CIIIC Start program, 2026-2027
-- Youngsters, Supporting Young Farm Animals, NWO, 2023-2028 
+- **[TRUMAN](https://truman-horizon.eu/): Trustworthy Human-centric Artificial Intelligence**, Horizon Europe (2025–ongoing). PI for the University of Twente; the Pervasive Systems group contributes to Work Package 3 (AI Methods).
+- **SEFAP: Smart Experimental Facilities for Aquatic Processes**, NWO Research Infrastructure (2025–ongoing). PI for the University of Twente.
+- **Youngsters: Supporting Young Farm Animals**, NWO (2023–2028). PI; two PhD positions in the Pervasive Systems group, in collaboration with Wageningen University.
+- **Responsible Immersive Support for Firefighter Retreat under Unreliable Spatial and Communication Information**, Nationaal Regieorgaan Praktijkgericht Onderzoek SIA (NWO), NGF-CIIIC Start programme (2026–2027). PI.
+- **Strategic partnership on earable computing** with Nokia Bell Labs.
 
-<!-- TODO (Özlem): add the accepted CIIIC project here. Format:
-- **ACRONYM: Full title**, funded by CIIIC (2026–). Role of PS in one or two sentences.
--->
+Contributing Projects at the University of Twente
+-------------------------------------------------
+- **Smart Connected Bikes**, NWO (2021–2026)
+- **H2OForALL**, Horizon Europe (2022–2026)
+- **Ecologic: Emission Control and Logistics Optimization for Green Infrastructure Construction**, TKI Dinalog (2023–2026)
 
 Past Projects as Principal Investigator
 ---------------------------------------

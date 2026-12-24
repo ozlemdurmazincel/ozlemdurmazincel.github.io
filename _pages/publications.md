@@ -7,7 +7,19 @@ author_profile: true
 
 
 {% include base_path %}
-Full list of publications available at  [Google Scholar Page](https://scholar.google.com.tr/citations?user=r9h9Zp4AAAAJ) 
+6,900+ citations, h-index 35 ([Google Scholar](https://scholar.google.com/citations?user=r9h9Zp4AAAAJ), June 2026). Recent publications are listed below; see Google Scholar or [ORCID](https://orcid.org/0000-0002-6229-7343) for the complete list.
+
+Selected Publications
+---------------------
+* Ö. Durmaz Incel, A. Ghosh, B. Krishnamachari, K. Chintalapudi. Fast Data Collection in Tree-Based Wireless Sensor Networks. *IEEE Transactions on Mobile Computing*, 11(1), 2012.
+* A. Ghosh, Ö. Durmaz Incel, V.S.A. Kumar, B. Krishnamachari. Multi-Channel Scheduling and Spanning Trees: Throughput-Delay Trade-off for Fast Data Collection in Sensor Networks. *IEEE/ACM Transactions on Networking*, 19(6), 2011.
+* Ö. Durmaz Incel. A Survey on Multi-Channel Communication in Wireless Sensor Networks. *Elsevier Computer Networks*, 55(13), 2011.
+* Ö. Durmaz Incel, M. Kose, C. Ersoy. A Review and Taxonomy of Activity Recognition on Mobile Phones. *Springer BioNanoScience*, 3, 2013.
+* M. Shoaib, S. Bosch, Ö. Durmaz Incel, H. Scholten, P.J.M. Havinga. Fusion of Smartphone Motion Sensors for Physical Activity Recognition. *Sensors*, 14(6), 2014.
+* M. Shoaib, S. Bosch, Ö. Durmaz Incel, H. Scholten, P.J.M. Havinga. Complex Human Activity Recognition Using Smartphone and Wrist-Worn Motion Sensors. *Sensors*, 16(4), 2016.
+* Ö. Durmaz Incel et al. DAKOTA: Sensor and Touch Screen-Based Continuous Authentication on a Mobile Banking Application. *IEEE Access*, 9, 2021.
+* Ö. Durmaz Incel, S.Ö. Bursa. On-Device Deep Learning for Mobile and Wearable Sensing Applications: A Review. *IEEE Sensors Journal*, 2023.
+
 
 2026 
 ======

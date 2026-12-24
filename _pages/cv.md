@@ -9,6 +9,12 @@ redirect_from:
 
 {% include base_path %}
 
+Key Figures
+-----------
+* **Research impact:** 6,900+ citations, h-index 35, i10-index 62 (Google Scholar, June 2026); Stanford–Elsevier top 2% most-cited scientists (career-long impact), 2020–2025
+* **Funding since 2024 (PI for UT):** over €1.2M, including Horizon Europe TRUMAN, NWO SEFAP and NWO-SIA NGF-CIIIC, plus two PhD positions in NWO Youngsters
+* **Supervision:** 5 completed PhD/EngD theses, 9 ongoing PhD candidates as promotor, 20+ completed MSc theses
+
 Academic Positions
 ------------------
 * **Associate Professor 1 (UHD1) and Chair of the Pervasive Systems Research Group**, University of Twente, the Netherlands (2024–present)
@@ -38,13 +44,19 @@ Editorial and Advisory Roles
 ----------------------------
 * Associate Editor, ACM IMWUT (since 2024) and IEEE Internet Computing (since 2024)
 * Member, Lorentz Center Informatics Scientific Advisory Board (since 2024)
-* Member, Advisory Board of the Advanced Manufacturing Center, University of Twente
+* Member, Scientific Board of the Advanced Manufacturing Center, University of Twente
+* Member, Advisory Board of the EEMCS Data Science & AI Lab, University of Twente
+* UT Representative, Steering Board, ARISE (Dutch national research infrastructure for biodiversity monitoring)
 
 See [Service](/services/) for conference organisation, programme committees and doctoral committees.
 
 Awards
 ------
+* Stanford–Elsevier list of the top 2% most-cited scientists (career-long impact), 2020–2025
 * Science Academy Young Scientist Award (BAGEP), Türkiye, 2021
+* Newton Mobility Grant, Royal Society, UK (visit to UCL), 2020
+* Best Paper Award, ACM Q2SWinet 2010; Best Poster Award, IEEE SECON 2007
+* N2Women Fellowship, 2008
 
 Supervision
 -----------

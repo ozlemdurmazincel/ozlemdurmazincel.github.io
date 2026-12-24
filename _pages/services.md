@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: ""
+title: "Service"
 permalink: /services/
 author_profile: true
 redirect_from:
@@ -17,17 +17,21 @@ Advisory/Scientific Boards and Evaluation Panels
 - Member, [Lorentz Center](https://www.lorentzcenter.nl/) Informatics Scientific Advisory Board, since 2024
 - Member, Scientific Board of the Advanced Manufacturing Center, University of Twente
 - Member, Advisory Board of the EEMCS Data Science & AI Lab, University of Twente
+- Representative of the Embedded Systems portfolio, Manufacturing@UT, University of Twente (since 2026)
 - Member/UT Representative, Steering Board, ARISE (Dutch national research infrastructure for biodiversity monitoring)
+- Independent evaluator: NWO (2023, 2025, 2026); European Commission, FP7 and H2020 (2012–2022); CHIST-ERA (2014); TÜBİTAK ARDEB and TEYDEB (2013–2024)
+- Panel member, Istanbul Development Agency (2018, 2020)
 
 
 Conference and Workshop Organization
 =========================   
-- Percom 2027 The 25th International Conference on Pervasive Computing and Communications (PhD Forum Chair)
+- ISWC 2027, International Symposium on Wearable Computers, Seoul (TPC Co-Chair)
+- IEEE PerCom 2027, the 25th International Conference on Pervasive Computing and Communications (PhD Forum Co-Chair)
 - The 2nd DiversityOne Open Challenge at UbiComp/ISWC 2026 (Co-chair)
 - UbiComp4VRU 2026, 2nd International Workshop on Ubiquitous Computing for Vulnerable Road Users (Co-chair)
 - EMDL 2026 - 7th International Worskhop on Embedded and Mobile Deep Learning (The Role of Mobile Computing in the Generative AI Era), PC Co-Chair
 - PervasiveHealth 2025, 2026 - 20th International Conference on Pervasive Computing Technologies for Healthcare (Workshops Chair)
-- iWOAR 2025 - 10th International Workshop on Sensor-Based Activity Recognition and Artificial Intelligence (Conference Chair)
+- iWOAR 2025 - 10th International Workshop on Sensor-Based Activity Recognition and Artificial Intelligence (General Chair)
 - CompSys Research for a Sustainable and Equitable Digital Infrastructure, ICTOpen 2025 (Co-chair)
 - SmartNets 2023 – International Conference on Smart Applications, Communications and Networking (Keynote chair)
 - PervasiveHealth 2016 - 10th International Conference on Pervasive Computing Technologies for Healthcare (Publications Chair),
@@ -42,6 +46,7 @@ Conference and Workshop Organization
 
 Doctoral Committees
 =========================   
+- University of Kassel, 2026 (reviewer)
 - Jeanne Parmentier, Utrecht/Twente University, 2026
 - Kristina Kirsten, HPI, University of Potsdam, 2026
 - Thomas Hackett, University of Twente, 2026

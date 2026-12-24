@@ -7,10 +7,10 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Özlem DURMAZ INCEL "
+title                    : "Özlem Durmaz Incel"
 title_separator          : "-"
-name                     : &name "Ozlem"
-description              : &description "personal description"
+name                     : &name "Özlem Durmaz Incel"
+description              : &description "Özlem Durmaz Incel, Associate Professor and Chair of the Pervasive Systems Research Group at the University of Twente. Research on mobile and wearable sensing, earables, Edge AI and the Internet of Things."
 url                      : https://ozlemdurmazincel.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "ozlemdurmazincel.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Özlem Durmaz Incel"
   avatar           : "profileozlem.png"
-  bio              : "Chair, Pervasive Systems Research Group, University of Twente"
+  bio              : "Associate Professor and Chair, Pervasive Systems Research Group, University of Twente"
   location         : "Enschede/the Netherlands"
   employer         :
   pubmed           : 

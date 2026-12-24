@@ -1,0 +1,163 @@
+/* ==========================================================================
+   Custom styles: a quieter, more editorial look on top of the theme
+   ========================================================================== */
+
+body {
+  color: $text-color;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Masthead: name set in serif, calm navigation, thin accent rule on top */
+.masthead {
+  border-top: 3px solid $accent;
+  border-bottom: 1px solid $border-color;
+}
+
+.masthead__menu-item a {
+  font-size: 0.95em;
+  letter-spacing: 0.01em;
+}
+
+.masthead__menu-item--lg a {
+  font-family: $serif-display;
+  font-size: 1.3em;
+  font-weight: 600;
+  color: $accent;
+  letter-spacing: 0;
+}
+
+/* Sidebar */
+.author__name {
+  font-family: $serif-display;
+  font-size: 1.15em;
+  color: $accent;
+}
+
+.author__bio {
+  line-height: 1.45;
+}
+
+/* Headings */
+.page__content,
+.archive {
+  h1, h2 {
+    font-family: $serif-display;
+    font-weight: 600;
+    color: $accent;
+    letter-spacing: -0.005em;
+  }
+
+  h2 {
+    font-size: 1.45em;
+    margin-top: 2.2em;
+    padding-bottom: 0.35em;
+    border-bottom: 1px solid $border-color;
+  }
+
+  a {
+    text-decoration: none;
+    border-bottom: 1px solid rgba($link-color, 0.3);
+
+    &:hover {
+      text-decoration: none;
+      border-bottom-color: $link-color-hover;
+    }
+  }
+
+  li {
+    margin-bottom: 0.45em;
+    line-height: 1.55;
+  }
+}
+
+.page__title,
+.archive .page__title,
+.archive h1:first-child {
+  font-family: $serif-display;
+  font-weight: 600;
+  color: $accent;
+}
+
+/* Lead paragraph on the home page */
+.lead {
+  font-size: 1.15em;
+  line-height: 1.6;
+  color: #1c2126;
+}
+
+/* Highlights callout */
+.highlights {
+  margin: 2em 0 1em;
+  padding: 1.1em 1.4em 0.6em;
+  background: $accent-soft;
+  border-left: 4px solid $accent;
+  border-radius: 2px;
+
+  h2 {
+    margin-top: 0 !important;
+    border-bottom: none !important;
+    font-size: 1.15em !important;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-family: $sans-serif !important;
+  }
+
+  ul {
+    margin-left: 0;
+    padding-left: 1.1em;
+  }
+}
+
+/* News lists: date column + text */
+.news {
+  ul {
+    list-style: none;
+    margin-left: 0;
+    padding-left: 0;
+  }
+
+  li {
+    position: relative;
+    padding: 0.55em 0 0.55em 7.4em;
+    margin: 0 !important;
+    border-bottom: 1px solid $border-color;
+  }
+
+  li:last-child {
+    border-bottom: none;
+  }
+}
+
+.news-date {
+  position: absolute;
+  left: 0;
+  top: 0.75em;
+  width: 7.5em;
+  font-size: 0.8em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6b7580;
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .news li {
+    padding-left: 0;
+  }
+
+  .news-date {
+    position: static;
+    display: block;
+    width: auto;
+  }
+}
+
+/* Hiring notice on the home page: easier to read than the theme's small default */
+.page__content .notice--info {
+  font-size: 0.9em !important;
+
+  p, li {
+    font-size: 1em;
+  }
+}
